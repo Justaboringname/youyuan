@@ -1,0 +1,20 @@
+{
+  "name": "youyuan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "shot": "node tools/shot.mjs",
+    "test": "node tools/shot.mjs --test",
+    "film:sdr": "node tools/record.mjs --rate=60",
+    "film:hdr": "node tools/record-hdr.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "playwright": "1.60.0",
+    "vite": "8.4.2"
+  },
+  "license": "MIT"
+}

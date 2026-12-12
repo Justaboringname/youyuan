@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>游园 · Youyuan — 夜游短片</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;background:#101519;color:#f1e9d9;font:16px/1.6 system-ui,-apple-system,sans-serif}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 46% 32%,#243743,#0e1318 73%)}
+main{width:min(92vw,1200px,calc((100svh - 190px)*16/9));min-width:min(92vw,660px);margin:2rem auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{margin-bottom:1.25rem}
+h1{font:400 clamp(26px,3vw,40px) "Kaiti SC",STKaiti,serif;letter-spacing:.16em;margin:0}
+small{font:500 12px ui-monospace,monospace;color:#b7bbb0;letter-spacing:.18em}
+video{aspect-ratio:16/9;background:#0b1013;width:100%;display:block;border-radius:3px;box-shadow:0 12px 60px #03070b66}
+a{color:#e4cca8;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#e4cca84a}
+a:hover,a:focus{color:white;text-decoration-color:currentColor}
+footer{color:#b7bbb0;font-size:14px;margin-top:1.2rem}
+</style>
+<main>
+<header><h1>游园 <small>YOUYUAN</small></h1><a href="./">入园 · Play ↗</a></header>
+<video controls playsinline preload="none" poster="assets/garden.jpg" src="assets/preview.mp4" aria-label="游园 · 38-second trailer"></video>
+<footer><span>姑苏夜游　/　Suzhou at night</span><a href="https://github.com/Justaboringname/youyuan/releases/latest">完整演示 · Full film</a><a href="https://github.com/Justaboringname/youyuan">GitHub ↗</a></footer>
+</main>
+</html>
