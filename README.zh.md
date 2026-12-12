@@ -1,5 +1,7 @@
 <div align="center">
 
+由 **GPT-6.3 Astra** 制作
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" width="100%" alt="游园。提一盏灯，夜游苏州园林。图中是月下的拱桥、临水的亭子和倒映在池中的三盏灯。">

@@ -1,5 +1,7 @@
 <div align="center">
 
+Created by **GPT-6.3 Astra**
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img src="assets/hero-light.svg" width="100%" alt="Youyuan. A moonlit bridge and a pavilion with three lanterns reflected in the pond.">
